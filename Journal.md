@@ -1,0 +1,33 @@
+## Day 1
+
+**Learned:** I learned that a local folder and a GitHub repo are separate things, and they are connected with `git remote`. An empty repo has no `main` branch, so the first commit has to go to `main` before I can open a PR from another branch. I set my name and email with `git config --global` so every commit carries my identity.
+
+**Confused about:**
+- Today I got the error "not a git repository". I was confused. I fixed it by using commands.
+
+**A decision I made and why:** I pushed a small first commit to `main`, then created the branch `docs/D1-readme-journal` for the rest of my work, because a PR needs `main` to compare against. I chose "Ignore files and continue" in Vite so it wouldn't delete my README.
+
+**Tomorrow I will:** Study semantic HTML and Git branching, read the Figma design carefully, and plan the HTML structure of the home and events list pages./ Day 2 plan
+
+**What I expect from this month:**
+I expect to build EventHub from HTML and CSS up to Next.js and understand each step. I want to explain my own code without help.
+
+**What worries me:**
+I'm worried about explaining my code at standup without AI, and about falling behind in Week 2 (JavaScript). Today I lost time on Git folder mistakes. My plan is to read error messages carefully and ask early in chat.
+
+### Self-study notes
+
+**1. Why vibe coding hurts**
+Vibe coding means accepting AI code without understanding it. The risks are no mental model, no debugging skill, false confidence, a messy codebase, hidden security problems, and career risk. This month I build the skill to judge AI output myself.
+
+**2. How the web works**
+When I type a URL, DNS turns the domain name into an IP address. The browser sends an HTTP request to the server, the server sends back HTML, CSS and JavaScript, and the browser reads them and draws the page.
+
+**3. How engineers work**
+When I'm stuck I read the error message, try for 30 minutes, check the official docs, then ask in team chat with three things: what I'm trying to do, what I tried, and what happened.
+
+**4.How engineers work**
+ How do I ask a good question.(8main points)
+
+ **4.Git pro book**
+ started...

@@ -13,7 +13,7 @@
 I expect to build EventHub from HTML and CSS up to Next.js and understand each step. I want to explain my own code without help.
 
 **What worries me:**
-I'm worried about explaining my code at standup without AI, and about falling behind in Week 2 (JavaScript). Today I lost time on Git folder mistakes. My plan is to read error messages carefully and ask early in chat.
+I'm worried about explaining my code at standup without AI, and about falling behind in Week 2 (JavaScript).
 
 ### Self-study notes
 

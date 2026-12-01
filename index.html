@@ -4,31 +4,29 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>EventHub - Home</title>
-    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <!-- Navigation Bar -->
     <nav class="navbar">
         <div class="nav-logo">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
             EventHub
         </div>
         <div class="nav-links">
-            <a href="index.html" class="active">Events</a>
+            <a href="index.html">Events</a>
             <a href="#">My bookings</a>
             <a href="#">Favourites (2)</a>
         </div>
     </nav>
 
-    <!-- Hero Section (Dark Green Background) -->
+    <!-- Hero Section -->
     <header class="hero-section">
         <div class="container">
             <p class="hero-eyebrow">WORKSHOPS · CONCERTS · MEETUPS ACROSS SRI LANKA</p>
-            <h1 class="hero-title">Find something worth showing up for this weekend.</h1>
-            <p class="hero-subtitle">Browse local events, save the ones you like and book a seat in under a minute.</p>
+            <h1>Find something worth showing up for this weekend.</h1>
+            <p>Browse local events, save the ones you like and book a seat in under a minute.</p>
             
-            <!-- Search Bar (White background) -->
+            <!-- Search Bar -->
             <div class="hero-search">
                 <input type="text" placeholder="Search by event, venue or city">
                 <select>
@@ -36,7 +34,7 @@
                     <option>Colombo</option>
                     <option>Kandy</option>
                 </select>
-                <button class="btn btn-accent">Find events</button> <!-- Note: Accent color from PDF -->
+                <button type="button">Find events</button>
             </div>
         </div>
     </header>
@@ -44,25 +42,25 @@
     <main class="container">
         
         <!-- Browse by Category -->
-        <h2 class="section-title">Browse by category</h2>
+        <h2>Browse by category</h2>
         <div class="category-grid">
-            <a href="events.html" class="category-card bg-tech">
+            <a href="events.html" class="category-card">
                 <h3>Tech</h3>
                 <p>12 events</p>
             </a>
-            <a href="events.html" class="category-card bg-music">
+            <a href="events.html" class="category-card">
                 <h3>Music</h3>
                 <p>8 events</p>
             </a>
-            <a href="events.html" class="category-card bg-workshop">
+            <a href="events.html" class="category-card">
                 <h3>Workshops</h3>
                 <p>15 events</p>
             </a>
-            <a href="events.html" class="category-card bg-business">
+            <a href="events.html" class="category-card">
                 <h3>Business</h3>
                 <p>6 events</p>
             </a>
-            <a href="events.html" class="category-card bg-food">
+            <a href="events.html" class="category-card">
                 <h3>Food</h3>
                 <p>9 events</p>
             </a>
@@ -70,19 +68,18 @@
 
         <!-- Coming up this month -->
         <div class="section-header-row">
-            <h2 class="section-title">Coming up this month</h2>
-            <a href="events.html" class="link-primary">See all events &rarr;</a>
+            <h2>Coming up this month</h2>
+            <a href="events.html">See all events &rarr;</a>
         </div>
 
         <!-- Mini Event Grid (6 Cards) -->
         <section class="event-grid">
+            
             <!-- Card 1 -->
             <article class="event-card">
-                <div class="card-image bg-tech">
+                <div class="card-image">
                     <span class="badge-category">Tech</span>
-                    <button class="btn-favorite">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
-                    </button>
+                    <button type="button" class="btn-favorite">Save</button>
                 </div>
                 <div class="card-content">
                     <span class="card-date">FRI, 12 DEC · 6:00 PM</span>
@@ -97,11 +94,9 @@
 
             <!-- Card 2 -->
             <article class="event-card">
-                <div class="card-image bg-workshop">
+                <div class="card-image">
                     <span class="badge-category">Workshop</span>
-                    <button class="btn-favorite">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
-                    </button>
+                    <button type="button" class="btn-favorite">Save</button>
                 </div>
                 <div class="card-content">
                     <span class="card-date">SAT, 13 DEC · 7:00 AM</span>
@@ -116,11 +111,9 @@
 
             <!-- Card 3 -->
             <article class="event-card">
-                <div class="card-image bg-music">
+                <div class="card-image">
                     <span class="badge-category">Music</span>
-                    <button class="btn-favorite">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
-                    </button>
+                    <button type="button" class="btn-favorite">Save</button>
                 </div>
                 <div class="card-content">
                     <span class="card-date">SAT, 13 DEC · 7:30 PM</span>
@@ -135,11 +128,9 @@
 
             <!-- Card 4 -->
             <article class="event-card">
-                <div class="card-image bg-business">
+                <div class="card-image">
                     <span class="badge-category">Business</span>
-                    <button class="btn-favorite">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
-                    </button>
+                    <button type="button" class="btn-favorite">Save</button>
                 </div>
                 <div class="card-content">
                     <span class="card-date">TUE, 16 DEC · 6:30 PM</span>
@@ -154,11 +145,9 @@
             
             <!-- Card 5 -->
             <article class="event-card">
-                <div class="card-image bg-workshop">
+                <div class="card-image">
                     <span class="badge-category">Workshop</span>
-                    <button class="btn-favorite">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
-                    </button>
+                    <button type="button" class="btn-favorite">Save</button>
                 </div>
                 <div class="card-content">
                     <span class="card-date">SAT, 20 DEC · 10:00 AM</span>
@@ -173,11 +162,9 @@
 
             <!-- Card 6 -->
             <article class="event-card">
-                <div class="card-image bg-food">
+                <div class="card-image">
                     <span class="badge-category">Food</span>
-                    <button class="btn-favorite">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
-                    </button>
+                    <button type="button" class="btn-favorite">Save</button>
                 </div>
                 <div class="card-content">
                     <span class="card-date">SUN, 21 DEC · 4:00 PM</span>
@@ -197,13 +184,13 @@
                 <h3>Running an event?</h3>
                 <p>List it on EventHub and reach people near you.</p>
             </div>
-            <button class="btn btn-secondary">Contact us</button>
+            <button type="button">Contact us</button>
         </section>
 
     </main>
 
     <!-- Footer -->
-    <footer class="footer">
+    <footer>
         <span>© 2026 EventHub</span>
     </footer>
 

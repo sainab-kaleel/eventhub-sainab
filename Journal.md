@@ -30,4 +30,14 @@ When I'm stuck I read the error message, try for 30 minutes, check the official 
  How do I ask a good question.(8main points)
 
  **4.Git pro book**
- started...
+ 
+
+ ## Day 2
+**Learned:** How to structure a page with semantic HTML.(header, nav, main, section, article, footer)
+**Built:** study design notes,Created the HTML structure for the home and events list pages.
+**PR:** feat/W1-02-html-structure and feat/W1-03-design-tokens 
+
+## Day 3
+**Learned:** How CSS variables (design tokens) work and why we use `rem` for font sizes.
+**Built:** Created `tokens.css` and `base.css`. Tested them with a scratch file and deleted it.
+**PR:** W1-03 Design Tokens-feat(styles): add design tokens and base styles-feat/W1-03-design-tokens

@@ -1,3 +1,59 @@
+
+/* --- W1-06: Event Detail Page Layout --- */
+.event-detail {
+  display: grid;
+  grid-template-columns: 1fr; /* Mobile: stacked */
+  gap: var(--space-6);
+  padding: var(--space-4) 0;
+}
+
+/* Desktop: Two columns (image left, booking right) */
+@media (min-width: 1024px) {
+  .event-detail {
+    grid-template-columns: 2fr 1fr; 
+    align-items: start;
+  }
+}
+
+.event-detail__booking {
+  background-color: var(--surface);
+  border: 1px solid #e2e8f0;
+  border-radius: var(--radius-md);
+  padding: var(--space-6);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1); 
+}
+
+.btn-primary {
+  background-color: var(--primary-600);
+  color: white;
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  width: 100%;
+  border: none;
+  cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 /* --- W1-05: Events Grid Layout --- */
 
 /* --- Category Header Colors (W1-04 Modifiers) --- */

@@ -1,3 +1,85 @@
+/* --- W1-05: Events Grid Layout --- */
+
+/* --- Category Header Colors (W1-04 Modifiers) --- */
+.event-card__header--tech {
+  background-color: var(--primary-100); 
+}
+.event-card__header--workshop {
+  background-color: #FEF3C7; /* Light yellow */
+}
+.event-card__header--music {
+  background-color: #E0E7FF; /* Light purple */
+}
+.event-card__header--business {
+  background-color: #F1F5F9; /* Light grey */
+}
+.event-card__header--food {
+  background-color: #FCE7F3; /* Light pink */
+}
+
+/* Center the ticket icon */
+.event-card__icon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 32px;
+  opacity: 0.8;
+}
+
+/* --- Seats Badges (W1-04 Modifiers) --- */
+.event-card__seats--urgent {
+  background-color: var(--warning-100); /* #FFEDD5 */
+  color: var(--accent-600); /* #EA580C */
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+}
+
+.event-card__seats--sold-out {
+  background-color: #1e293b; /* Dark slate */
+  color: white;
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-full); /* Pill shape */
+  font-weight: 600;
+}
+
+
+
+
+
+
+
+.events-grid {
+  display: grid;
+  grid-template-columns: 1fr; /* Mobile: 1 column */
+  gap: var(--space-6); /* Uses your spacing token */
+  padding: var(--space-4) 0;
+}
+
+/* Tablet: 2 columns (768px and up) */
+@media (min-width: 768px) {
+  .events-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Desktop: 3 columns (1024px and up) */
+@media (min-width: 1024px) {
+  .events-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Large Desktop: 4 columns (1280px and up) */
+@media (min-width: 1280px) {
+  .events-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/*w1-04*/
+
 /*Event card*/
 .event-card{
     background-color: var(--surface);
@@ -22,7 +104,7 @@
   background-color: var(--primary-100); /* Light teal */
 }
 .event-card__header--workshop {
-  background-color: #FEF3C7; /* Light yellow - you can add this token later */
+  background-color: #FEF3C7; /* Light yellow -  can add this token later */
 }
 .event-card__image {
   width: 100%;

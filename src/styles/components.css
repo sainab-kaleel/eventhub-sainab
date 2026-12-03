@@ -99,13 +99,6 @@
   padding: var(--space-3);
 }
 
-/* The colored backgrounds for different categories */
-.event-card__header--tech {
-  background-color: var(--primary-100); /* Light teal */
-}
-.event-card__header--workshop {
-  background-color: #FEF3C7; /* Light yellow -  can add this token later */
-}
 .event-card__image {
   width: 100%;
   height: 100%;

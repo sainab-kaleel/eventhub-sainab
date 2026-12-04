@@ -30,4 +30,46 @@ When I'm stuck I read the error message, try for 30 minutes, check the official 
  How do I ask a good question.(8main points)
 
  **4.Git pro book**
- started...
+ 
+
+ ## Day 2
+**Learned:** How to structure a page with semantic HTML.(header, nav, main, section, article, footer)
+**Built:** study design notes,Created the HTML structure for the home and events list pages.
+**PR:** feat/W1-02-html-structure and feat/W1-03-design-tokens 
+
+## Day 3
+**Learned:** How CSS variables (design tokens) work and why we use `rem` for font sizes.
+**Built:** Created `tokens.css` and `base.css`. Tested them with a scratch file and deleted it.
+**PR:** W1-03 Design Tokens-feat(styles): add design tokens and base styles-feat/W1-03-design-tokens
+
+## Day 4
+
+**Learned:** 
+* How to use Flexbox for 1-dimensional layouts (like the inside of an event card) and CSS Grid for 2-dimensional layouts (like the events list grid and the detail page).
+* How to use media queries (`@media (min-width: 768px)`) to make layouts responsive (1 column on mobile, 2-4 on desktop).
+* How to use modifier classes (like `--tech` or `--urgent`) to change colors and styles for specific cards without duplicating code.
+
+**Built:**
+* W1-04: Event card styles using Flexbox and design tokens.
+* W1-05: Responsive events grid using CSS Grid.
+* W1-06: Event detail page two-column layout.
+
+**A decision I made and why:** 
+* Because my W1-02 and W1-03 PRs are not merged yet, I used a **Stacked PR** (based on the W1-03 branch) as suggested in the guide. I informed my mentor about this.
+
+**PR Link:** [W1-04/05/06 Styles PR](https://github.com/sainab-kaleel/eventhub-sainab/pull/6)
+
+## Day 5
+
+**Learned:** 
+* How to build an accessible booking form using correct HTML input types (`email`, `tel`, `select`) and the `required` attribute.
+* How to do a mobile-first pass (writing small-screen CSS first, then using `min-width` media queries for larger screens).
+* Accessibility basics: visible focus outlines, matching labels to IDs, and using SVG icons instead of emojis so they can be styled with CSS colors.
+
+**Built:**
+* W1-07: Booking form markup and styles.
+* W1-08: Accessibility pass and global footer. 
+* Ran the Lighthouse Accessibility audit and got a score of 94.
+
+**A decision I made and why:** 
+* I used a "Stacked PR" again for W1-07 because my previous CSS PRs are still waiting for review. I added the footer and fixed the icon colors as part of the W1-08 accessibility pass in the same PR.

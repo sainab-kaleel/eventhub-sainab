@@ -57,7 +57,7 @@ When I'm stuck I read the error message, try for 30 minutes, check the official 
 **A decision I made and why:** 
 * Because my W1-02 and W1-03 PRs are not merged yet, I used a **Stacked PR** (based on the W1-03 branch) as suggested in the guide. I informed my mentor about this.
 
-**PR Link:** [W1-04/05/06 Styles PR](https://github.com/sainab-kaleel/eventhub-sainab/pull/6)
+**PR Link:** https://github.com/sainab-kaleel/eventhub-sainab/pull/6
 
 ## Day 5
 
@@ -73,3 +73,16 @@ When I'm stuck I read the error message, try for 30 minutes, check the official 
 
 **A decision I made and why:** 
 * I used a "Stacked PR" again for W1-07 because my previous CSS PRs are still waiting for review. I added the footer and fixed the icon colors as part of the W1-08 accessibility pass in the same PR.
+
+## Day 6
+
+**Learned:** 
+* The difference between `let`, `const`, and `var`. (Always use `const` unless you need to reassign).
+* `==` checks value, `===` checks value AND type. Always use `===`.
+* A closure is a function that remembers the variables where it was created.
+
+**Built:**
+* W2-01: Created `src/utils/format.js` with `formatPrice`, `seatsLeft`, and `formatDate`. 
+* Used `Intl.NumberFormat` and `Intl.DateTimeFormat` to format data properly for Sri Lanka.
+
+**PR Link:** https://github.com/sainab-kaleel/eventhub-sainab/pull/7

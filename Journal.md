@@ -86,3 +86,21 @@ When I'm stuck I read the error message, try for 30 minutes, check the official 
 * Used `Intl.NumberFormat` and `Intl.DateTimeFormat` to format data properly for Sri Lanka.
 
 **PR Link:** https://github.com/sainab-kaleel/eventhub-sainab/pull/7
+
+## Day 7
+
+**Learned:** 
+* How to use array methods: `.filter()` (keeps items that pass a test), `.map()` (transforms items), `.find()` (gets the first match), and `.reduce()` (combines items into one value).
+* How to use destructuring to pull values out of objects (e.g., `const { title, city } = event`).
+* Why `.filter()` is perfect for search and category logic.
+
+**Built:**
+* W2-04: Created `src/utils/filters.js`. 
+* Wrote functions for `searchByTitle`, `filterByCategory`, `filterByCity`, and `filterByDateRange`.
+* Created a `filterEvents` function that combines all the filters together.
+
+**A decision I made and why:** 
+* I used `.filter()` for all the search and filter functions because it returns a new array without modifying the original data (pure functions).
+* I added a guard clause (`if (!searchTerm) return events;`) to return all events if the search box is empty.
+
+**PR Link:** https://github.com/sainab-kaleel/eventhub-sainab/pull/8

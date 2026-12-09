@@ -104,3 +104,17 @@ When I'm stuck I read the error message, try for 30 minutes, check the official 
 * I added a guard clause (`if (!searchTerm) return events;`) to return all events if the search box is empty.
 
 **PR Link:** https://github.com/sainab-kaleel/eventhub-sainab/pull/8
+
+## Day 8
+
+**Learned:** 
+* How to create elements in JavaScript using `document.createElement()` and append them with `.append()`.
+* Why using `textContent` is safer than `innerHTML` to prevent XSS attacks.
+* How to use `forEach` to loop through an array and render multiple cards on the screen.
+
+**Built:**
+* Created `src/ui/render.js` to dynamically generate the event cards.
+* Fixed a CSS overflow issue where the grid was cutting off the heart button on the right edge.
+* Rendered all 5 mock events in a responsive grid.
+
+**PR Link:** https://github.com/sainab-kaleel/eventhub-sainab/pull/9

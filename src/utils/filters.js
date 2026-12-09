@@ -1,10 +1,54 @@
-
 export const mockEvents = [
-  { id: 1, title: "React Colombo Meetup", category: "Tech", city: "Colombo", date: "2026-12-12" },
-  { id: 2, title: "Galle Fort Photo Walk", category: "Workshop", city: "Galle", date: "2026-12-13" },
-  { id: 3, title: "Kandy Drummers Live", category: "Music", city: "Kandy", date: "2026-12-13" },
-  { id: 4, title: "Jaffna Food Festival", category: "Food", city: "Jaffna", date: "2026-12-21" },
-  { id: 5, title: "Startup Pitch Night", category: "Business", city: "Colombo", date: "2026-12-16" }
+  { 
+    id: 1, 
+    title: "React Colombo Meetup", 
+    category: "Tech", 
+    city: "Colombo", 
+    date: "2026-12-12T18:00:00+05:30", 
+    price: 1500, 
+    seatsTotal: 80, 
+    seatsBooked: 32 
+  },
+  { 
+    id: 2, 
+    title: "Galle Fort Photo Walk", 
+    category: "Workshop", 
+    city: "Galle", 
+    date: "2026-12-13T07:00:00+05:30", 
+    price: 2500, 
+    seatsTotal: 20, 
+    seatsBooked: 14 
+  },
+  { 
+    id: 3, 
+    title: "Kandy Drummers Live", 
+    category: "Music", 
+    city: "Kandy", 
+    date: "2026-12-13T19:30:00+05:30", 
+    price: 3000, 
+    seatsTotal: 150, 
+    seatsBooked: 30 
+  },
+  { 
+    id: 4, 
+    title: "Jaffna Food Festival", 
+    category: "Food", 
+    city: "Jaffna", 
+    date: "2026-12-21T16:00:00+05:30", 
+    price: 500, 
+    seatsTotal: 300, 
+    seatsBooked: 0 
+  },
+  { 
+    id: 5, 
+    title: "Startup Pitch Night", 
+    category: "Business", 
+    city: "Colombo", 
+    date: "2026-12-16T18:30:00+05:30", 
+    price: 0, 
+    seatsTotal: 50, 
+    seatsBooked: 50 
+  }
 ];
 
 // 1. Search by Title

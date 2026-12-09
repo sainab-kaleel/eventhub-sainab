@@ -1,0 +1,471 @@
+/*W1-08: UI Components (Buttons & Inputs) */
+
+/* --- 1. Primary Button States --- */
+.btn-primary {
+  height: 44px; /* Matches PDF */
+  background-color: var(--primary-600);
+  color: white;
+  padding: 0 var(--space-4);
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  font-family: var(--font-body);
+  width: 100%;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: all 150ms ease-out; /* PDF says 150-250ms */
+}
+
+/* Hover State */
+.btn-primary:hover {
+  background-color: var(--primary-700); /* Darker green */
+}
+
+/* Focus State (Keyboard) */
+.btn-primary:focus-visible {
+  outline: 2px solid var(--primary-600);
+  outline-offset: 2px;
+}
+
+/* Disabled State */
+.btn-primary:disabled {
+  background-color: #cbd5e1; /* Grey */
+  color: #94a3b8;
+  cursor: not-allowed;
+}
+
+/* --- 2. Secondary / Ghost Button States --- */
+.btn-outline {
+  height: 44px;
+  background-color: transparent;
+  border: 1px solid #cbd5e1;
+  padding: 0 var(--space-4);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-body);
+  font-size: var(--font-size-body-sm);
+  color: var(--ink-900);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  transition: all 150ms ease-out;
+}
+
+.btn-outline:hover {
+  background-color: #f1f5f9;
+  border-color: var(--primary-600);
+  color: var(--primary-700);
+}
+
+/* --- 3. Input & Select States (The Form) --- */
+.form-group input,
+.form-group select {
+  height: 44px; /* Matches PDF */
+  padding: 0 var(--space-3);
+  border: 1px solid #cbd5e1;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-body);
+  font-size: var(--font-size-body);
+  width: 100%;
+  transition: all 150ms ease-out;
+}
+
+/* Focus State (Green border) */
+.form-group input:focus,
+.form-group select:focus {
+  outline: none; /* Remove default browser outline */
+  border: 2px solid var(--primary-600); /* Green border from PDF */
+}
+
+/* Error State (Red border) */
+.form-group input.error,
+.form-group select.error {
+  border: 2px solid var(--error-700); /* Red border */
+}
+
+/* Error Text (Red text) */
+.error-message {
+  color: var(--error-700);
+  font-size: var(--font-size-caption);
+  margin-top: var(--space-1);
+}
+
+/* =========================================
+   W1-08: Global Footer
+   ========================================= */
+.site-footer {
+  margin-top: var(--space-16); /* Large space before the footer */
+  padding: var(--space-6) 0;
+  border-top: 1px solid #e2e8f0;
+  background-color: var(--surface);
+  font-size: var(--font-size-caption);
+  color: #64748b; /* Muted text color */
+}
+
+.site-footer__content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px; /* Keeps the footer content from stretching too wide */
+  margin: 0 auto; /* Centers the content */
+  padding: 0 var(--space-4);
+  flex-wrap: wrap; /* Allows text to stack on mobile */
+  gap: var(--space-2);
+}
+
+/* On mobile, stack the text */
+@media (max-width: 600px) {
+  .site-footer__content {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+  /*W1-06 & W1-07: Detail Page & Booking Form*/  
+.event-detail {
+  display: grid;
+  grid-template-columns: 1fr; /* Mobile: stacked */
+  gap: var(--space-6);
+  padding: var(--space-4) 0;
+}
+
+
+/* Desktop: Two columns */
+@media (min-width: 1024px) {
+  .event-detail {
+    grid-template-columns: 2fr 1fr; 
+    align-items: start;
+  }
+}
+
+.event-detail__booking {
+  background-color: var(--surface);
+  border: 1px solid #e2e8f0;
+  border-radius: var(--radius-md);
+  padding: var(--space-6);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1); 
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: var(--primary-600);
+  color: white;
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  width: 100%;
+  border: none;
+  cursor: pointer;
+}
+.btn-outline {
+  background-color: transparent;
+  border: 1px solid #cbd5e1;
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-body);
+  font-size: var(--font-size-body-sm);
+  color: var(--ink-900);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.btn-outline:hover { background-color: #f1f5f9; }
+
+/* Info Box (Date, Venue, Host) */
+.event-info-box {
+  border: 1px solid #e2e8f0;
+  border-radius: var(--radius-md);
+  padding: var(--space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  background-color: var(--surface);
+}
+
+
+.event-info-item {
+  display: flex;
+  gap: var(--space-3);
+  align-items: flex-start;
+}
+
+.event-info-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary-700); /* This sets the color for the SVG */
+  font-size: 20px;
+}
+
+/* This makes sure any SVG inside the icon span takes on the color */
+.event-info-icon svg {
+  fill: currentColor; 
+}
+
+.event-info-item p {
+  margin: 0;
+  font-size: var(--font-size-caption);
+  color: #64748b;
+}
+
+
+/* Booking Form */
+.booking-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  margin-bottom: var(--space-4);
+}
+
+.form-group label {
+  font-size: var(--font-size-body-sm);
+  font-weight: 600;
+  color: var(--ink-900);
+}
+
+.form-group input,
+.form-group select {
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid #cbd5e1;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-body);
+  font-size: var(--font-size-body);
+  width: 100%;
+}
+
+/* Accessibility Focus */
+.form-group input:focus,
+.form-group select:focus {
+  outline: 2px solid var(--primary-600);
+  border-color: transparent;
+}
+
+.form-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: var(--space-4);
+  margin-bottom: var(--space-4);
+  padding-top: var(--space-4);
+  border-top: 1px dashed #cbd5e1;
+  font-size: var(--font-size-body-sm);
+}
+
+/* --- W1-05: Events Grid Layout --- */
+
+/* --- Category Header Colors (W1-04 Modifiers) --- */
+.event-card__header--tech {
+  background-color: var(--primary-100); 
+}
+.event-card__header--workshop {
+  background-color: #FEF3C7; /* Light yellow */
+}
+.event-card__header--music {
+  background-color: #E0E7FF; /* Light purple */
+}
+.event-card__header--business {
+  background-color: #F1F5F9; /* Light grey */
+}
+.event-card__header--food {
+  background-color: #FCE7F3; /* Light pink */
+}
+
+/* Center the ticket icon */
+.event-card__icon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 32px;
+  opacity: 0.8;
+}
+
+/* --- Seats Badges (W1-04 Modifiers) --- */
+.event-card__seats--urgent {
+  background-color: var(--warning-100); /* #FFEDD5 */
+  color: var(--accent-600); /* #EA580C */
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+}
+
+.event-card__seats--sold-out {
+  background-color: #1e293b; /* Dark slate */
+  color: white;
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-full); /* Pill shape */
+  font-weight: 600;
+}
+
+.events-grid {
+  display: grid;
+  /* Use auto-fit so it never overflows */
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+  gap: var(--space-6);
+  padding: var(--space-4);
+  
+}
+
+/* Tablet: 2 columns (768px and up) */
+@media (min-width: 768px) {
+  .events-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Desktop: 3 columns (1024px and up) */
+@media (min-width: 1024px) {
+  .events-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Large Desktop: 4 columns (1280px and up) */
+@media (min-width: 1280px) {
+  .events-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/*w1-04*/
+
+/*Event card*/
+.event-card{
+    background-color: var(--surface);
+     border: 1px solid #e2e8f0;
+     border-radius: var(--radius-md);
+     overflow: visible;
+     display: flex;
+     flex-direction: column;
+    font-family: var(--font-body);
+}
+.event-card__header {
+  position: relative;
+  height: 160px;
+  display: flex;
+  justify-content: flex-end; /* Puts the heart on the right */
+  padding: var(--space-3);
+}
+
+.event-card__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* Badge */
+.event-card__badge {
+position: absolute;
+  top: var(--space-3);
+  left: var(--space-3);
+  background-color: var(--surface);
+  color: var(--primary-700);
+  font-size: var(--font-size-caption);
+  font-weight: 600;
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-sm);
+  z-index: 10;
+}
+
+
+/* Heart Button */
+.event-card__favorite {
+  position: absolute;
+  top: var(--space-3);
+  right: var(--space-3); /* This anchors it 12px from the right edge */
+  background-color: var(--surface);
+  border: none;
+  border-radius: var(--radius-full);
+  width: 32px;
+  height: 32px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+ z-index: 10;
+}
+/* The Content Area */
+.event-card__content {
+  padding: var(--space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2); /* Adds space between date, title, venue */
+}
+
+.event-card__date {
+  font-size: var(--font-size-caption);
+  font-weight: 600;
+  color: var(--primary-700);
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.event-card__title {
+  font-family: var(--font-heading);
+  font-size: var(--font-size-title);
+  color: var(--ink-900);
+  margin: 0;
+}
+
+.event-card__venue {
+  font-size: var(--font-size-body-sm);
+  color: #64748b; /* A muted gray for the venue */
+  margin: 0;
+}
+
+/* --- The Footer (Flexbox!) --- */
+.event-card__footer {
+  display: flex;
+  justify-content: space-between; /* Pushes price to the left, seats to the right */
+  align-items: center; /* Vertically centers them */
+  margin-top: var(--space-2);
+  padding-top: var(--space-3);
+  border-top: 1px solid #e2e8f0;
+}
+
+.event-card__price {
+  font-weight: 700;
+  color: var(--ink-900);
+  font-size: var(--font-size-body);
+}
+
+.event-card__seats {
+  font-size: var(--font-size-caption);
+  color: #64748b;
+}
+/*W2-04: Event Card Layout*/
+
+.event-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--surface);
+  border: 1px solid #e2e8f0;
+  border-radius: var(--radius-md);
+  overflow: hidden; 
+  font-family: var(--font-body);
+}
+
+.event-card__header {
+  position: relative;
+  height: 160px;
+  width: 100%;
+  padding: var(--space-3); 
+}
+
+.event-card__header--tech { background-color: var(--primary-100); }
+.event-card__header--workshop { background-color: #FEF3C7; }
+.event-card__header--music { background-color: #E0E7FF; }
+.event-card__header--food { background-color: #FCE7F3; }
+.event-card__header--business { background-color: #F1F5F9; }
+
+.event-card__content {
+  padding: var(--space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}

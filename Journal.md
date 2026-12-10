@@ -118,3 +118,17 @@ When I'm stuck I read the error message, try for 30 minutes, check the official 
 * Rendered all 5 mock events in a responsive grid.
 
 **PR Link:** https://github.com/sainab-kaleel/eventhub-sainab/pull/9
+
+## Day 9
+
+**Learned:**
+* How to set up `json-server` to create a mock REST API from a `db.json` file.
+* Why `fetch` doesn't throw an error on a 404 or 500 response, and why I must check `response.ok` manually.
+* How to handle Loading, Error, and Success states in the UI.
+
+**Built:**
+* W2-01: Created `db.json` with 6 events and added the `npm run api` script.
+* W2-02: Created `src/api/events.js` with `getEvents`, `getEvent`, and `createBooking`.
+* W2-03: Updated `main.js` to fetch data from the API and show loading, error, and success states.
+
+**PR Link:** https://github.com/sainab-kaleel/eventhub-sainab/pull/10

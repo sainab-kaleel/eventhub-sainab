@@ -1,0 +1,89 @@
+{
+  "events": [
+    {
+      "id": "evt-001",
+      "title": "React Colombo Meetup",
+      "category": "Tech",
+      "city": "Colombo",
+      "venue": "Trace Expert City",
+      "date": "2026-12-12T18:00:00+05:30",
+      "price": 1500,
+      "currency": "LKR",
+      "seatsTotal": 80,
+      "seatsBooked": 32,
+      "imageUrl": "/images/evt-001.jpg",
+      "description": "Monthly meetup for React developers to share knowledge and network."
+    },
+    {
+      "id": "evt-002",
+      "title": "Galle Fort Photo Walk",
+      "category": "Workshop",
+      "city": "Galle",
+      "venue": "Clock Tower",
+      "date": "2026-12-13T07:00:00+05:30",
+      "price": 2500,
+      "currency": "LKR",
+      "seatsTotal": 20,
+      "seatsBooked": 14,
+      "imageUrl": "/images/evt-002.jpg",
+      "description": "Capture the beauty of the historic Galle Fort with fellow photographers."
+    },
+    {
+      "id": "evt-003",
+      "title": "Kandy Drummers Live",
+      "category": "Music",
+      "city": "Kandy",
+      "venue": "Lakeside Hall",
+      "date": "2026-12-13T19:30:00+05:30",
+      "price": 3000,
+      "currency": "LKR",
+      "seatsTotal": 150,
+      "seatsBooked": 30,
+      "imageUrl": "/images/evt-003.jpg",
+      "description": "An evening of traditional Kandyan drumming and cultural performances."
+    },
+    {
+      "id": "evt-004",
+      "title": "Startup Pitch Night",
+      "category": "Business",
+      "city": "Colombo",
+      "venue": "Innovation Hub",
+      "date": "2026-12-16T18:30:00+05:30",
+      "price": 0,
+      "currency": "LKR",
+      "seatsTotal": 50,
+      "seatsBooked": 50,
+      "imageUrl": "/images/evt-004.jpg",
+      "description": "Watch early-stage startups pitch their ideas to investors and the community."
+    },
+    {
+      "id": "evt-005",
+      "title": "Watercolour for Beginners",
+      "category": "Workshop",
+      "city": "Negombo",
+      "venue": "Beach Road Studio",
+      "date": "2026-12-20T10:00:00+05:30",
+      "price": 3500,
+      "currency": "LKR",
+      "seatsTotal": 15,
+      "seatsBooked": 1,
+      "imageUrl": "/images/evt-005.jpg",
+      "description": "A relaxing introduction to watercolour painting by the sea."
+    },
+    {
+      "id": "evt-006",
+      "title": "Jaffna Food Festival",
+      "category": "Food",
+      "city": "Jaffna",
+      "venue": "Old Park",
+      "date": "2026-12-21T16:00:00+05:30",
+      "price": 500,
+      "currency": "LKR",
+      "seatsTotal": 300,
+      "seatsBooked": 0,
+      "imageUrl": "/images/evt-006.jpg",
+      "description": "Taste authentic Northern Sri Lankan cuisine and enjoy live music."
+    }
+  ],
+  "bookings": []
+}

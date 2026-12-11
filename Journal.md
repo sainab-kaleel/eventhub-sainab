@@ -132,3 +132,20 @@ When I'm stuck I read the error message, try for 30 minutes, check the official 
 * W2-03: Updated `main.js` to fetch data from the API and show loading, error, and success states.
 
 **PR Link:** https://github.com/sainab-kaleel/eventhub-sainab/pull/10
+
+## Day 10
+
+**Learned:**
+* How to use `URLSearchParams` to read the `?id=` from the URL.
+* How to send a POST request with `fetch` and `JSON.stringify`.
+* How to build a multi-step UI (form -> success page) using `createElement`.
+* How to use `localStorage` to save favourites across page refreshes.
+
+**Built:**
+* W2-05: Detail page that fetches a single event by ID using the API.
+* W2-06: Booking form with HTML5 validation, POST to `/bookings`, and a "You're booked!" success page with a generated booking code.
+* W2-07: Favourites functionality using `localStorage` (heart toggles and persists).
+* W2-08: Reviewed all files; none exceed 150 lines.
+
+**PR Link:** https://github.com/sainab-kaleel/eventhub-sainab/pull/11
+            https://github.com/sainab-kaleel/eventhub-sainab/pull/12

@@ -85,5 +85,23 @@
       "description": "Taste authentic Northern Sri Lankan cuisine and enjoy live music."
     }
   ],
-  "bookings": []
+  "bookings": [
+    {
+      "eventId": "evt-001",
+      "name": "zainab kaleel",
+      "email": "zainab23@gmail.commm",
+      "seats": 1,
+      "total": 1500,
+      "id": "3GyRYl7xGhI"
+    },
+    {
+      "eventId": "evt-001",
+      "name": "zainab kaleel",
+      "email": "zainab12@gmail.com",
+      "seats": 2,
+      "total": 3000,
+      "id": "mdTVTpvmyiA"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }

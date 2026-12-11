@@ -1,9 +1,13 @@
 import { formatDate, formatPrice, seatsLeft } from '../utils/format.js';
+import { isFavourite, addFavourite, removeFavourite } from '../utils/storage.js';
 
 export function createEventCard(event) {
   // 1. Create the main card element
-  const card = document.createElement('article');
-  card.classList.add('event-card');
+const card = document.createElement('a');
+card.classList.add('event-card');
+card.href = `/detail.html?id=${event.id}`;
+card.style.textDecoration = 'none'; // Remove underline
+card.style.color = 'inherit'; // Keep text colors
 
   // --- THE HEADER (Colored background, badge, heart) ---
   const header = document.createElement('div');
@@ -18,14 +22,36 @@ export function createEventCard(event) {
   icon.classList.add('event-card__icon');
   icon.textContent = '🎟️';
 
-  const favBtn = document.createElement('button');
+   const favBtn = document.createElement('button');
   favBtn.classList.add('event-card__favorite');
-  favBtn.textContent = '♡';
+  
   // FORCE the position with inline styles:
   favBtn.style.position = 'absolute';
   favBtn.style.top = '12px';
   favBtn.style.right = '12px';
   favBtn.style.zIndex = '10';
+
+  // Check if this event is already saved
+  const saved = isFavourite(event.id);
+  
+  // Set the initial look
+  favBtn.textContent = saved ? '♥' : '♡';
+  favBtn.style.color = saved ? 'var(--error-700)' : 'inherit';
+
+  // Add the click event
+  favBtn.addEventListener('click', (e) => {
+    e.stopPropagation(); // Prevents clicking the card if it's a link
+    
+    if (isFavourite(event.id)) {
+      removeFavourite(event.id);
+      favBtn.textContent = '♡';
+      favBtn.style.color = 'inherit';
+    } else {
+      addFavourite(event.id);
+      favBtn.textContent = '♥';
+      favBtn.style.color = 'var(--error-700)';
+    }
+  });
 
   // Put badge, icon, and heart inside the header
   header.append(badge, icon, favBtn);
@@ -62,6 +88,5 @@ export function createEventCard(event) {
 
   // --- PUT IT ALL TOGETHER ---
   card.append(header, content);
-
   return card;
 }

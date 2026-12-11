@@ -469,3 +469,26 @@ position: absolute;
   flex-direction: column;
   gap: var(--space-2);
 }
+
+/*W2-06: Form Focus and Error States*/
+
+/* When the user types a valid email or text, keep the green focus */
+.form-group input:focus,
+.form-group select:focus {
+  outline: 2px solid var(--primary-600);
+  border-color: transparent;
+}
+
+/* If the input is invalid AND the user has typed something, turn it red */
+.form-group input:invalid:not(:placeholder-shown) {
+  border: 2px solid var(--error-700);
+  outline: none; /* Remove green outline if it's an error */
+}
+
+/* Show the error message text below the input */
+.form-group input:invalid:not(:placeholder-shown) + .error-text {
+  display: block;
+  color: var(--error-700);
+  font-size: var(--font-size-caption);
+  margin-top: var(--space-1);
+}

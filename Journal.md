@@ -149,3 +149,35 @@ When I'm stuck I read the error message, try for 30 minutes, check the official 
 
 **PR Link:** https://github.com/sainab-kaleel/eventhub-sainab/pull/11
             https://github.com/sainab-kaleel/eventhub-sainab/pull/12
+
+## Day 11
+
+**Learned:**
+* The difference between React and Vanilla JS: React uses components (functions that return JSX) and a virtual DOM for efficient updates.
+* JSX: HTML-like syntax inside JavaScript. It uses `className` instead of `class`, and `{}` for embedding JavaScript expressions.
+* Props: data passed into a component from its parent, like function arguments. They are read-only.
+* Lists: using `.map()` to render an array of components, and why each item needs a unique `key` prop.
+* TypeScript basics: how to define interfaces and types for objects, and why `any` defeats the purpose of TypeScript (it disables type checking).
+
+**Built:**
+* W3-01: Set up a Vite + React + TypeScript project with ESLint and Prettier. Created the folder structure.
+* W3-02: Created TypeScript types for `Event`, `Booking`, and `Filters` in `src/types/event.ts` with no `any`.
+* W3-03: Built static `Header`, `EventCard`, and `EventList` components.
+
+**PR Link:** https://github.com/sainab-kaleel/eventhub-sainab/pull/13
+
+## Day 12
+
+**Learned:**
+* React State: data a component remembers between renders, created with `useState`.
+* Controlled inputs: the input's value comes from state, and `onChange` updates the state.
+* Lifting state up: moving shared state to a common parent component and passing it down as props.
+* Derived data: the filtered list can be calculated directly from `events` + `filters` without needing its own state.
+* Why a component re-renders: when a state setter is called, React re-runs the component function to update the UI.
+
+**Built:**
+* W3-03 (continued): Built `FilterBar`, `SearchInput`, `EmptyState`, and `ErrorState` components.
+* W3-05: Built a controlled `BookingForm` with validation (name, email, phone, max 4 seats), dynamic total, and a disabled submit button while sending.
+* Connected the filters to `App.tsx` so the event list updates dynamically.
+
+**PR Link:** https://github.com/sainab-kaleel/eventhub-sainab/pull/14

@@ -181,3 +181,19 @@ When I'm stuck I read the error message, try for 30 minutes, check the official 
 * Connected the filters to `App.tsx` so the event list updates dynamically.
 
 **PR Link:** https://github.com/sainab-kaleel/eventhub-sainab/pull/14
+
+## Day 13
+
+**Learned:**
+* How `useEffect` runs after render and how dependency arrays control when it re-runs.
+* Cleanup functions prevent race conditions when filters change quickly (ignoring outdated responses).
+* A custom hook (`useEvents`, `useEvent`) bundles state and effects so components stay simple.
+* Why derived data (like the filtered list) should be computed during render, not stored in state via an effect.
+* How to keep fetch calls inside a dedicated `services/` layer.
+
+**Built:**
+* W3-04: Created typed `services/events.ts` (`getEvents`, `getEvent`).
+* Created `hooks/useEvents.ts` and `hooks/useEvent.ts` with loading, error, and empty states.
+* Updated `App.tsx` to fetch real data from `json-server` and render the loading/error/empty states.
+
+**PR Link:** https://github.com/sainab-kaleel/eventhub-sainab/pull/15

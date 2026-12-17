@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  /* --- Colours (design page 1) --- */
+  --color-primary-600: #0F766E;
+  --color-primary-700: #115E59;
+  --color-primary-100: #CCFBF1;
+  --color-primary-50: #F0FDFA;
+  --color-ink-900: #0F172A;
+  --color-ink-600: #475569;
+  --color-border: #E2E8F0;
+  --color-surface: #F8FAFC;
+  --color-accent-600: #EA580C;
+  --color-success-700: #15803D;
+  --color-error-700: #B91C1C;
+  --color-warning-100: #FFEDD5;
+
+  /* --- Fonts --- */
+  --font-heading: 'Plus Jakarta Sans', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  /* --- Radius --- */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-full: 9999px;
+}

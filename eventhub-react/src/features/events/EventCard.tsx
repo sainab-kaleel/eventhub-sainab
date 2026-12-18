@@ -2,7 +2,7 @@ import type { Event } from '../../types/event';
 import { Badge } from '../../components/Badge';
 import type { BadgeVariant } from '../../components/Badge';
 import { formatDate, formatPrice, seatsLeft } from '../../utils/format';
-import { useFavourites } from '../../context/FavouritesContext';
+import { useFavourites } from '../../context/useFavourites';
 import { Link } from 'react-router-dom';
 
 interface EventCardProps {

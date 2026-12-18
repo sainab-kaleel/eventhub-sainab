@@ -1,13 +1,5 @@
-import { createContext, useContext, useEffect, useState, type ReactNode } from 'react';
-
-interface FavouritesContextValue {
-  favourites: string[];
-  toggleFavourite: (id: string) => void;
-  isFavourite: (id: string) => boolean;
-  count: number;
-}
-
-const FavouritesContext = createContext<FavouritesContextValue | undefined>(undefined);
+import { useEffect, useState, type ReactNode } from 'react';
+import { FavouritesContext } from './favouritesContextObject';
 
 const STORAGE_KEY = 'eventhub_favourites';
 
@@ -36,12 +28,4 @@ export function FavouritesProvider({ children }: { children: ReactNode }) {
       {children}
     </FavouritesContext.Provider>
   );
-}
-
-export function useFavourites(): FavouritesContextValue {
-  const ctx = useContext(FavouritesContext);
-  if (!ctx) {
-    throw new Error('useFavourites must be used within FavouritesProvider');
-  }
-  return ctx;
 }

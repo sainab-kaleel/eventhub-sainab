@@ -1,4 +1,6 @@
 import { NavLink } from 'react-router-dom';
+import { useFavourites } from '../context/FavouritesContext';
+
 
 const linkClass = ({ isActive }: { isActive: boolean }) =>
   `hover:text-primary-700 ${isActive ? 'underline text-primary-700 font-semibold' : ''}`;

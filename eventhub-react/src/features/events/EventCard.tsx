@@ -2,6 +2,8 @@ import type { Event } from '../../types/event';
 import { Badge } from '../../components/Badge';
 import type { BadgeVariant } from '../../components/Badge';
 import { formatDate, formatPrice, seatsLeft } from '../../utils/format';
+import { useFavourites } from '../../context/FavouritesContext';
+import { Link } from 'react-router-dom';
 
 interface EventCardProps {
   event: Event;
@@ -26,20 +28,26 @@ const categoryToVariant: Record<string, BadgeVariant> = {
 export function EventCard({ event }: EventCardProps) {
   const headerBg = headerColors[event.category] ?? 'bg-surface';
   const badgeVariant = categoryToVariant[event.category] ?? 'tech';
+  const { isFavourite, toggleFavourite } = useFavourites();
+  const saved = isFavourite(event.id);
 
   return (
     <article className="flex flex-col overflow-hidden rounded-md border border-border bg-surface transition-all duration-200 ease-out hover:shadow-md hover:-translate-y-0.5 motion-reduce:transition-none motion-reduce:hover:translate-y-0">
       <div className={`relative h-40 p-3 ${headerBg}`}>
         <Badge variant={badgeVariant}>{event.category}</Badge>
         <button
-          aria-label="Save event"
+          aria-label={saved ? 'Remove from favourites' : 'Add to favourites'}
+          onClick={(e) => {
+            e.preventDefault();
+            toggleFavourite(event.id);
+          }}
           className="absolute right-3 top-3 flex h-8 w-8 items-center justify-center rounded-full bg-surface text-ink-900 shadow-sm hover:text-error-700 focus-visible:ring-2 focus-visible:ring-primary-600"
         >
-          ♡
+          {saved ? '♥' : '♡'}
         </button>
       </div>
 
-      <div className="flex flex-col gap-2 p-4">
+      <Link to={`/events/${event.id}`} className="flex flex-col gap-2 p-4 text-inherit no-underline">
         <h3 className="font-heading text-lg font-semibold text-ink-900">
           {event.title}
         </h3>
@@ -58,7 +66,7 @@ export function EventCard({ event }: EventCardProps) {
             {seatsLeft(event.seatsTotal, event.seatsBooked)} seats left
           </span>
         </div>
-      </div>
+      </Link>
     </article>
   );
 }

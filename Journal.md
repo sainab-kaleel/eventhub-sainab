@@ -197,3 +197,21 @@ When I'm stuck I read the error message, try for 30 minutes, check the official 
 * Updated `App.tsx` to fetch real data from `json-server` and render the loading/error/empty states.
 
 **PR Link:** https://github.com/sainab-kaleel/eventhub-sainab/pull/15
+
+## Day 14
+
+**Learned:**
+* Tailwind CSS v4 with Vite: install `tailwindcss` and `@tailwindcss/vite`, add plugin to `vite.config.ts`, and `@import "tailwindcss"` in CSS.
+* `@theme` directive to define design tokens (colours, fonts, radius) as CSS variables that generate utility classes like `bg-primary-600`, `rounded-md`, `font-heading`.
+* Utility-first styling vs plain CSS files.
+* Responsive prefixes (`md:`, `lg:`) and state variants (`hover:`, `focus:`, `disabled:`).
+* `motion-reduce:` variant for respecting `prefers-reduced-motion`.
+* Building reusable components with variant props (Button primary/secondary/ghost).
+
+**Built:**
+* W3-06: Installed Tailwind v4 and moved all design tokens to `@theme`.
+* Created `Button`, `Badge`, and `Input` components with typed variants.
+* Migrated `Header`, `EventCard`, `EventList`, `FilterBar`, `SearchInput`, and `BookingForm` to Tailwind classes.
+* Verified no inline styles remain and hover/focus/reduced-motion states match the design.
+
+**PR Link:** https://github.com/sainab-kaleel/eventhub-sainab/pull/16

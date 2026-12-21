@@ -231,3 +231,21 @@ When I'm stuck I read the error message, try for 30 minutes, check the official 
 * W3-09: Wrote vanilla vs React comparison note in the PR.
 
 **PR Link:** https://github.com/sainab-kaleel/eventhub-sainab/pull/17
+
+## Day 16
+
+**Learned:**
+* Next.js App Router file-based routing: folders in `app/` become URLs, `page.tsx` creates a route, `layout.tsx` wraps pages and persists between navigations.
+* Server vs client components: components are server components by default; `"use client"` is required for state, effects and event handlers. Making everything client ships more JS and loses server benefits.
+* `next/link` enables client-side navigation with prefetching; `usePathname` is used for active nav styling.
+* `localStorage` is not available during SSR — read it inside a lazy `useState` initializer or `useEffect` with a `typeof window` guard.
+* React 19 ESLint rule `react-hooks/set-state-in-effect` and why synchronous setState inside effects can cause cascading renders.
+
+**Built:**
+* W4-01: Created Next.js 16 project (`eventhub-next`) with TypeScript, Tailwind v4, ESLint, `src/app/`.
+* Moved types, lib/format, theme tokens, components, features, hooks, services, and context from Week 3.
+* Added `"use client"` only where interactivity requires it.
+* Root layout with Header and footer; Home page, Events placeholder, Bookings placeholder, Favourites placeholder.
+* Replaced React Router with `next/link` and `usePathname`.
+
+**PR Link:** https://github.com/sainab-kaleel/eventhub-sainab/pull/18

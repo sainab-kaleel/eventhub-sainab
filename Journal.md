@@ -215,3 +215,19 @@ When I'm stuck I read the error message, try for 30 minutes, check the official 
 * Verified no inline styles remain and hover/focus/reduced-motion states match the design.
 
 **PR Link:** https://github.com/sainab-kaleel/eventhub-sainab/pull/16
+
+## Day 15
+
+**Learned:**
+* React Router: BrowserRouter, Routes, Route, nested routes with Layout + Outlet.
+* useParams to read /:id and NavLink for active link styling.
+* React Context: createContext, Provider, custom hook (useFavourites) for shared state.
+* Persisting context state to localStorage with useState initializer + useEffect.
+* Guarding a context hook when used outside its provider.
+
+**Built:**
+* W3-07: Routing with /, /events, /events/:id, /bookings, /favourites and 404 page. Layout with Header/footer.
+* W3-08: FavouritesContext with localStorage; heart toggles on EventCard; Header shows count; Favourites page lists saved titles.
+* W3-09: Wrote vanilla vs React comparison note in the PR.
+
+**PR Link:** https://github.com/sainab-kaleel/eventhub-sainab/pull/17

@@ -1,0 +1,8 @@
+export default function BookingsPage() {
+  return (
+    <section className="p-6">
+      <h1 className="font-heading text-2xl font-bold text-ink-900">My bookings</h1>
+      <p className="mt-2 text-ink-600">No bookings yet.</p>
+    </section>
+  );
+}

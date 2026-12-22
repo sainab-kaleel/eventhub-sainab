@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///C:/EventHub/eventhub-next/src/app/favicon.ico.mjs%20(structured%20image%20object)"],"sourcesContent":["import src from \"IMAGE\";\nexport default { src, width: 48, height: 48 }\n"],"names":["src","width","height"],"mappings":";;;;AAAA;;uCACe;IAAEA,KAAAA,8JAAG;IAAEC,OAAO;IAAIC,QAAQ;AAAG"}},
+    {"offset": {"line": 17, "column": 0}, "map": {"version":3,"sources":["file:///C:/EventHub/eventhub-next/src/app/page.tsx"],"sourcesContent":["import Link from 'next/link';\n\nexport default function Home() {\n  return (\n    <section className=\"px-6 py-10\">\n      <h1 className=\"font-heading text-3xl font-bold text-ink-900\">\n        Find something worth showing up for\n      </h1>\n      <p className=\"mt-2 text-ink-600\">\n        Workshops, concerts and meetups across Sri Lanka.\n      </p>\n      <Link\n        href=\"/events\"\n        className=\"mt-4 inline-block rounded-sm bg-primary-600 px-4 py-2 text-white hover:bg-primary-700\"\n      >\n        Browse events\n      </Link>\n    </section>\n  );\n}"],"names":["Home","className","href"],"mappings":";;;;;AAAA;;;AAEe,SAASA;IACtB,qBACE,kQAAC;QAAQC,WAAU;;0BACjB,kQAAC;gBAAGA,WAAU;0BAA+C;;;;;;0BAG7D,kQAAC;gBAAEA,WAAU;0BAAoB;;;;;;0BAGjC,kQAAC,8MAAI;gBACHC,MAAK;gBACLD,WAAU;0BACX;;;;;;;;;;;;AAKP"}}]
+}

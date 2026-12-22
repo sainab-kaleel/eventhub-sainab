@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///C:/EventHub/eventhub-next/src/app/events/page.tsx"],"sourcesContent":["export default function EventsPage() {\r\n  return (\r\n    <section className=\"p-6\">\r\n      <h1 className=\"font-heading text-2xl font-bold text-ink-900\">All events</h1>\r\n      <p className=\"mt-2 text-ink-600\">Events list coming soon.</p>\r\n    </section>\r\n  );\r\n}"],"names":["EventsPage","className"],"mappings":";;;;;;AAAe,SAASA;IACtB,qBACE,kQAAC;QAAQC,WAAU;;0BACjB,kQAAC;gBAAGA,WAAU;0BAA+C;;;;;;0BAC7D,kQAAC;gBAAEA,WAAU;0BAAoB;;;;;;;;;;;;AAGvC"}},
+    {"offset": {"line": 39, "column": 0}, "map": {"version":3,"sources":["file:///C:/EventHub/eventhub-next/src/app/favicon.ico.mjs%20(structured%20image%20object)"],"sourcesContent":["import src from \"IMAGE\";\nexport default { src, width: 48, height: 48 }\n"],"names":["src","width","height"],"mappings":";;;;AAAA;;uCACe;IAAEA,KAAAA,8JAAG;IAAEC,OAAO;IAAIC,QAAQ;AAAG"}}]
+}

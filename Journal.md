@@ -249,3 +249,20 @@ When I'm stuck I read the error message, try for 30 minutes, check the official 
 * Replaced React Router with `next/link` and `usePathname`.
 
 **PR Link:** https://github.com/sainab-kaleel/eventhub-sainab/pull/18
+
+## Day 17
+
+**Learned:**
+* Server vs Client components: server by default, can be async and fetch directly; client needs `"use client"` for state/effects/handlers.
+* Route Handlers `app/api/.../route.ts` with `GET`/`POST` replace json-server.
+* `searchParams` in Next.js 16 is a Promise and must be awaited.
+* Functions cannot be passed from Server to Client components (not serializable).
+* Validation must happen on the server too; return proper status codes (400/201).
+* In-memory bookings reset on server restart.
+
+**Built:**
+* W4-02: Moved `db.json` to `data/`, created `lib/data.ts`, `GET /api/events`, `POST /api/bookings` with validation.
+* W4-03: Server component `events/page.tsx` filters by URL search params; FilterBar updates URL with `useRouter`.
+* Tested API JSON, filtered routes, and 201/400 booking responses.
+
+**PR Link:** https://github.com/sainab-kaleel/eventhub-sainab/pull/19
